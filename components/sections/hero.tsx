@@ -25,7 +25,7 @@ export function Hero() {
         Robison
         <br />
         <span className="text-foreground-secondary">
-          Desenvolvedor Full Stack Júnior
+          Desenvolvedor Full Stack Júnior.
         </span>
       </motion.h1>
 
