@@ -75,4 +75,34 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "rr-totem-impressao",
+    name: "RR Totem de Impressão",
+    tagline: "Autoatendimento para impressão de documentos",
+    description:
+      "Sistema de autoatendimento para impressão de documentos, com envio de arquivos digitais, cálculo de páginas, integração com pagamentos online e gerenciamento de pedidos. Desenvolvido para oferecer praticidade e facilitar o acesso a serviços de impressão.",
+    problem:
+      "Facilitar o acesso a serviços de impressão com um fluxo de autoatendimento para envio de documentos e gerenciamento de pedidos.",
+    role:
+      "Desenvolvimento de um sistema de autoatendimento para impressão de documentos.",
+    features: [
+      "Envio de arquivos digitais",
+      "Cálculo de páginas",
+      "Integração com pagamentos online",
+      "Gerenciamento de pedidos",
+    ],
+    stack: [
+      "React 19",
+      "Vite",
+      "TypeScript",
+      "CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Supabase Edge Functions (Deno)",
+      "InfinitePay",
+      "Mercado Pago",
+    ],
+    liveUrl:
+      "https://impressora-autonoma.robilao1.workers.dev/?totem=totem-001",
+  },
 ];
