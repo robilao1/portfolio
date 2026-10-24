@@ -100,7 +100,6 @@ export const projects: Project[] = [
       "PostgreSQL",
       "Supabase Edge Functions (Deno)",
       "InfinitePay",
-      "Mercado Pago",
     ],
     liveUrl:
       "https://impressora-autonoma.robilao1.workers.dev/?totem=totem-001",
