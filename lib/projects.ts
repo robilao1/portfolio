@@ -131,4 +131,24 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://mapa-social.appbarraiz.workers.dev/",
   },
+  {
+    slug: "controle-encomendas",
+    name: "Controle de Encomendas",
+    tagline: "Gestão de encomendas para condomínios",
+    description:
+      "Sistema para portarias de condomínios organizarem as encomendas recebidas, identificarem moradores e apartamentos, registrarem retiradas e acompanharem o histórico das movimentações.",
+    problem:
+      "Organizar o recebimento e a entrega de encomendas na portaria, mantendo o acompanhamento do que aguarda retirada e registrando as movimentações.",
+    role:
+      "Projeto idealizado e desenvolvido individualmente, com apoio de ferramentas de Inteligência Artificial. Minha participação envolveu a idealização, o planejamento, a definição das funcionalidades, a orientação da implementação, a análise técnica e a realização de testes.",
+    features: [
+      "Registro de encomendas recebidas associado a moradores e apartamentos",
+      "Cadastro e organização de moradores e apartamentos",
+      "Registro de retiradas e atualização do controle das encomendas",
+      "Gestão dos acessos dos funcionários",
+      "Histórico de recebimentos e retiradas",
+    ],
+    stack: ["Tecnologias não confirmadas"],
+    liveUrl: "https://controle-encomendas.cidan6021.workers.dev/",
+  },
 ];
