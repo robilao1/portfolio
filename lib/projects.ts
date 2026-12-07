@@ -104,4 +104,31 @@ export const projects: Project[] = [
     liveUrl:
       "https://impressora-autonoma.robilao1.workers.dev/?totem=totem-001",
   },
+  {
+    slug: "mapa-social",
+    name: "Mapa Social",
+    tagline: "Rede social, geolocalização e gestão de excursões",
+    description:
+      "Plataforma que integra rede social, geolocalização, eventos e gestão de excursões. Permite conectar pessoas, realizar check-ins em mapas interativos, organizar eventos e gerenciar passageiros com ingressos digitais e QR Code para controle de embarque.",
+    problem:
+      "Integrar rede social, geolocalização, eventos e gestão de excursões em uma única plataforma.",
+    role:
+      "Projeto idealizado e desenvolvido individualmente, com apoio de ferramentas de Inteligência Artificial. Minha participação envolveu a definição da ideia, planejamento das funcionalidades, orientação da implementação, análise do que está sendo construído, acompanhamento técnico e realização de testes. O projeto está publicado e em fase de testes.",
+    features: [
+      "Conexão entre pessoas em rede social",
+      "Check-ins em mapas interativos",
+      "Organização de eventos",
+      "Gestão de passageiros com ingressos digitais e QR Code",
+    ],
+    stack: [
+      "React",
+      "JavaScript",
+      "Supabase",
+      "PostgreSQL",
+      "MapLibre",
+      "Tailwind CSS",
+      "PWA",
+    ],
+    liveUrl: "https://mapa-social.appbarraiz.workers.dev/",
+  },
 ];
